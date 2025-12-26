@@ -1,0 +1,2 @@
+# $RNT
+RENT crypto 
